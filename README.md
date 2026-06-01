@@ -1,0 +1,4 @@
+
+```bash
+grails run-app
+```
